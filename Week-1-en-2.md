@@ -15,11 +15,11 @@ Gedaan door: Redouan El Ayadi
 **Bezoeker**	Kan de website bekijken en informatie lezen]
 
 # Evaluatie Oefen-repository aanmaken
-Gedaan door: Rick van der Spek, Eens Can en Redouan El Ayadi
+Gedaan door: Rick van der Spek, Enes Can en Redouan El Ayadi
 [Het maken van de Oefen-Repository ging goed op de fouten die we hadden verwacht na dan, We hebben de problemen opgelost door Redouan het project aan te laten maken en naar GIT te pushen. Vervolgens hebben we een VENDOR map toegevoegd en een Key in het ENV file toegevoegd om het werkende te krijgen. Buiten de Takenlijst hebben we niet echt afspraken gemaakt buiten de standaardregels van bereikbaar blijven. We gebruiken als Desktop App GITKRAKEN maar voornamelijk gebruiken we gewoon onze Terminals. Onze Git kennis was al een beetje aanwezig we gebruiken geen LinkedIn omdat het te langdradig is en we de belangrijkste commands op deze pagina kunnen vinden https://rogerdudler.github.io/git-guide/.
 
 # Desktop App
-Gedaan door: Rick van der Spek, Eens Can en Redouan El Ayadi
+Gedaan door: Rick van der Spek, Enes Can en Redouan El Ayadi
 [We hebben hiervoor gekozen omdat het makkelijk te installeren is en best makkelijk in de gebruik en er staan veel tutorials over maar voornamelijk gebruiken we onze terminals]
 
 # Laravel Repo
