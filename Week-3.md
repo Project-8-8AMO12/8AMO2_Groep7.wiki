@@ -1,22 +1,22 @@
-# Naam1
-**Wat heb je sinds de vorige stand-up gedaan?**
+# Redouan El Ayadi
+**Niks**
 
-**Wat ga je vandaag doen?**
+**Migration Toevoegen Database Aanmaken Begin Maken aan Homepage**
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Geen Misschien wat ondersteuning van Enes bij het MAC/Windows probleem**
 
 
-# Naam2 
-**Wat heb je sinds de vorige stand-up gedaan?**
+# Enes
+**Niks**
 
-**Wat ga je vandaag doen?**
+**Hoofdontwerp Bespreken En Begin maken aan de Pagina's**
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Geen**
 
 
 # Naam3
-**Wat heb je sinds de vorige stand-up gedaan?**
+**Niks**
 
-**Wat ga je vandaag doen?**
+**Hoofdontwerp Bespreken En Begin maken aan de Pagina's**
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Geen**
