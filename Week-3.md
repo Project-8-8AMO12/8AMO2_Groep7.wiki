@@ -1,7 +1,7 @@
 # Redouan El Ayadi
-Begonnen aan het creëren van een template voor de huisstyle zodat de projectgenoten aan hun eigen pagina's kunnen beginnen.
+Begonnen aan het creëren van een template voor de huisstijl zodat de projectgenoten aan hun eigen pagina's kunnen beginnen.
 
-Migration toevogen, database aanmaken en beginnen aan het maken van de homepage. Gezamenlijk de huisstyle bespreken. Na afloop gezamenlijk een template creëren zodat de pagina's dezelfde UI (User Interface) hebben.
+Migration toevoegen, DB aanmaken en beginnen aan het maken van de HomePage. Gezamenlijk de huisstyle bespreken. Na afloop gezamenlijk een template creëren zodat de pagina's dezelfde UI (User Interface) hebben.
 
 Ondersteuning van Enes bij het pushen van een compatibility fix tussen Windows en macOS.
 
