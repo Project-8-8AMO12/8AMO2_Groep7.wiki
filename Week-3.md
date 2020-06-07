@@ -1,22 +1,23 @@
 # Redouan El Ayadi
-**Niks**
+Begonnen aan het creëren van een template voor de huisstyle zodat de projectgenoten aan hun eigen pagina's kunnen beginnen.
 
-**Migration Toevoegen Database Aanmaken Begin Maken aan Homepage**
+Migration toevogen, database aanmaken en beginnen aan het maken van de homepage. Gezamenlijk de huisstyle bespreken. Na afloop gezamenlijk een template creëren zodat de pagina's dezelfde UI (User Interface) hebben.
 
-**Geen Misschien wat ondersteuning van Enes bij het MAC/Windows probleem**
-
-
-# Enes
-**Niks**
-
-**Hoofdontwerp Bespreken En Begin maken aan de Pagina's**
-
-**Geen**
+Ondersteuning van Enes bij het pushen van een compatibility fix tussen Windows en macOS.
 
 
-# Naam3
-**Niks**
+# Enes Can
+Rick geholpen met de laravel applicatie en diverse problemen met betrekking tot de server opgelost.
 
-**Hoofdontwerp Bespreken En Begin maken aan de Pagina's**
+Gezamenlijk de huisstyle bespreken. Na afloop gezamenlijk een template creëren zodat de pagina's dezelfde UI (User Interface) hebben.
 
-**Geen**
+Redouan ondersteunen bij het pushen van een compatibility fix tussen Windows en macOS.
+
+
+# Rick van der Spek
+Ondersteuning van Enes ontvangen bij het configureren van de laravel applicatie.
+
+Gezamenlijk de huisstyle bespreken. Na afloop gezamenlijk een template creëren zodat de pagina's dezelfde UI (User Interface) hebben.
+
+
+De compatibility fix met het groepsverband uittesten en eventuele problemen documenteren. 
