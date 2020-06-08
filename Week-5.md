@@ -3,25 +3,34 @@
 ## Redouan El Ayadi
 **DB Toegevoegd, Migrations Toegevoegd En Begonnen aan de HomePage. De huisstijl hebben we doormiddel van een Wireframe besproken en zo ook de kleuren en font(size)**
 
-**Wat ga je vandaag doen?**
+**Ga ik de HomePage veder realiseren en Wat opdrachten voor andere vakken maken**
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Geen Obstakels, Mogelijk wel hulp van Enes**
 
 
-## Naam2 
+## Enes Can
 **Wat heb je sinds de vorige stand-up gedaan?**
 
 **Wat ga je vandaag doen?**
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Geen Obstakels, Mogelijk Redouan helpen.**
 
 
-## Naam3
+## Rick van der Spek
 **Wat heb je sinds de vorige stand-up gedaan?**
 
 **Wat ga je vandaag doen?**
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Nee**
+
+
+
+
+
+
+
+
+
 
 
 # Donderdag
