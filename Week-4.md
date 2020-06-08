@@ -1,22 +1,22 @@
 # Redouan El Ayadi
-**Me Opdrachten Afgerond**
+Me Opdrachten Afgerond
 
-**Niks**
+Niks
 
-**Nee**
+Nee
 
 
 # Enes Can 
-**Me Opdrachten Afgerond**
+Me Opdrachten Afgerond
 
-**Niks**
+Niks
 
-**Nee**
+Nee
 
 
 # Rick van der Spek
-**Me Opdrachten Afgerond**
+Me Opdrachten Afgerond
 
-**Niks**
+Niks
 
-**Nee**
+Nee
