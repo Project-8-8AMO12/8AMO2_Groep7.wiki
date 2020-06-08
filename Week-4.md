@@ -1,22 +1,21 @@
 # Naam1
-**Wat heb je sinds de vorige stand-up gedaan?**
+**Me Opdrachten Afgerond**
 
-**Wat ga je vandaag doen?**
+**Niks**
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
-
-# Naam2 
-**Wat heb je sinds de vorige stand-up gedaan?**
-
-**Wat ga je vandaag doen?**
-
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Nee**
 
 
-# Naam3
-**Wat heb je sinds de vorige stand-up gedaan?**
+# Enes Can 
+**Me Opdrachten Afgerond**
 
-**Wat ga je vandaag doen?**
+**Niks**
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Nee**
+
+
+# Rick van der Spek
+**Me Opdrachten Afgerond**
+**Niks**
+
+**Nee**
