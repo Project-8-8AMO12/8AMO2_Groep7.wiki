@@ -17,43 +17,33 @@ Geen Obstakels, Mogelijk Redouan helpen.
 
 
 ## Rick van der Spek
+Mijn probleem verholpen met Laravel Fout 500 en de Huisstijl besproken. 
+
+Ga ik de Vereniging Page veder realiseren en wat opdrachten maken voor andere vakken.
+
+Nee
+
+# Donderdag
+
+## Redouan El Ayadi
 Wat heb je sinds de vorige stand-up gedaan?
 
 Wat ga je vandaag doen?
 
-Nee
+Verwacht obstakels/problemen zie je? Kan het team je helpen?
 
 
+## Enes Can
+Wat heb je sinds de vorige stand-up gedaan?
+
+Wat ga je vandaag doen?
+
+Verwacht obstakels/problemen zie je? Kan het team je helpen?
 
 
+## Rick van der Spek
+Wat heb je sinds de vorige stand-up gedaan?
 
+Wat ga je vandaag doen?
 
-
-
-
-
-
-# Donderdag
-
-## Naam1
-**Wat heb je sinds de vorige stand-up gedaan?**
-
-**Wat ga je vandaag doen?**
-
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
-
-## Naam2 
-**Wat heb je sinds de vorige stand-up gedaan?**
-
-**Wat ga je vandaag doen?**
-
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
-
-## Naam3
-**Wat heb je sinds de vorige stand-up gedaan?**
-
-**Wat ga je vandaag doen?**
-
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Verwacht obstakels/problemen zie je? Kan het team je helpen?
