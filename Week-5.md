@@ -9,9 +9,9 @@ Geen Obstakels, Mogelijk wel hulp van Enes
 
 
 ## Enes Can
-Wat heb je sinds de vorige stand-up gedaan?
+Samen met de rest de Huisstijl besproken en geholpen met de Migrations met Redouan
 
-Wat ga je vandaag doen?
+Ga ik de Zwerm Gezien Page veder realiseren en wat opdrachten maken voor andere vakken.
 
 Geen Obstakels, Mogelijk Redouan helpen.
 
