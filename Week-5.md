@@ -26,11 +26,10 @@ Nee
 # Donderdag
 
 ## Redouan El Ayadi
-Wat heb je sinds de vorige stand-up gedaan?
+HomePage afgemaakt Navbar Afgerond. Opdrachten van andere vakken In Progress. Migrations Verbeteren
 
-Wat ga je vandaag doen?
-
-Verwacht obstakels/problemen zie je? Kan het team je helpen?
+Taken Afronden
+Nee
 
 
 ## Enes Can
