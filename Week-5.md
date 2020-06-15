@@ -34,16 +34,16 @@ Nee
 
 
 ## Enes Can
-Wat heb je sinds de vorige stand-up gedaan?
+Een template met ondersteuning voor bootstrap toegevoegd zodat mijn projectgenoten met de header/footer aan de slag kunnen. Verder heb ik een aantal componenten toegevoegd en het project iets overzichtelijker gemaakt om samen te werken.
 
-Wat ga je vandaag doen?
+Een aantal verbeteringen doorvoeren zodat bepaalde componenten correct worden weergegeven. Verder werken aan de huisstijl van de website. Een header/footer component maken met Rick.
 
-Verwacht obstakels/problemen zie je? Kan het team je helpen?
+Bespreken met Redouan en Rick hoe we de huisstijl zullen weergeven.
 
 
 ## Rick van der Spek
-Wat heb je sinds de vorige stand-up gedaan?
+Samengewerkt met projectgenoten om een aantal componenten te creëren.
 
-Wat ga je vandaag doen?
+Een header/footer component maken met Enes.
 
-Verwacht obstakels/problemen zie je? Kan het team je helpen?
+Bespreken met Redouan en Rick hoe we de huisstijl zullen weergeven.
