@@ -1,25 +1,29 @@
 # Maandag
 
-## Naam
+## Redouan El Ayadi
 **Wat heb je sinds de vorige stand-up gedaan?**
 
 **Wat ga je vandaag doen?**
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-## Naam
+## Enes Can
 **Wat heb je sinds de vorige stand-up gedaan?**
 
 **Wat ga je vandaag doen?**
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-## Naam
+## Rick van der Spek
 **Wat heb je sinds de vorige stand-up gedaan?**
 
 **Wat ga je vandaag doen?**
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+
+
+
 
 # Donderdag
 
