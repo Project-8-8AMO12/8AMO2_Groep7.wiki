@@ -24,22 +24,22 @@ Verwacht obstakels/problemen zie je? Kan het team je helpen?
 # Donderdag
 
 ## Redouan El Ayadi
-**Wat heb je sinds de vorige stand-up gedaan?**
+Wat heb je sinds de vorige stand-up gedaan?
 
-**Wat ga je vandaag doen?**
+Wat ga je vandaag doen?
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Verwacht obstakels/problemen zie je? Kan het team je helpen?
 
 ## Enes Can
-**Wat heb je sinds de vorige stand-up gedaan?**
+Wat heb je sinds de vorige stand-up gedaan?
 
-**Wat ga je vandaag doen?**
+Wat ga je vandaag doen?
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Verwacht obstakels/problemen zie je? Kan het team je helpen?
 
 ## Rick van der Spek
-**Wat heb je sinds de vorige stand-up gedaan?**
+Wat heb je sinds de vorige stand-up gedaan?
 
-**Wat ga je vandaag doen?**
+Wat ga je vandaag doen?
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Verwacht obstakels/problemen zie je? Kan het team je helpen?
