@@ -2,6 +2,8 @@
 
 ## Redouan El Ayadi
 Wat heb je sinds de vorige stand-up gedaan?
+Ik ben veder gegaan met de het realiseren van mijn pagina's en heb wat andere opdrachten gemaakt voor andere vakken.
+Daarnaast
 
 Wat ga je vandaag doen?
 
