@@ -3,32 +3,32 @@
 ## Redouan El Ayadi
 Ik ben veder gegaan met de het realiseren van mijn pagina's en heb wat andere opdrachten gemaakt voor andere vakken. Daarnaast heb ik een probleem met comitten dus stuur ik alles naar Eens en hij commit het voor mij.
 
-Ik ga veder met realiseren en aan de migrations werken samen met Enes.
+Ik ga veder met realiseren en aan de migrations werken samen met Enes en Rick.
 
 Ja met comitten en daar helpt Enes
 
 ## Enes Can
 Libary font awesome toegevoegd. En heb samen gewerkt met Redouan aan de Migrations. En ben veder gegaan met het realiseren van mijn pagina's
 
-Veder met Migrations werken met Redouan. En veder gegaan met realiseren. 
+Veder met Migrations werken met Redouan en Rick. En veder gegaan met realiseren. 
 
 Nee moet alleen Redouan helpen met comitten.
 
 ## Rick van der Spek
-Wat heb je sinds de vorige stand-up gedaan?
+Veder gegaan met de frontend van mijn pagina's en heb ook aan andere vakken gewerkt.
 
-Wat ga je vandaag doen?
+Samen met Enes en Redouan geholpen met e migrations.
 
-Verwacht obstakels/problemen zie je? Kan het team je helpen?
+Nee
 
 # Donderdag
 
 ## Redouan El Ayadi
-Wat heb je sinds de vorige stand-up gedaan?
+Ik ben begonnen met de Login/Registratie pagina, Daarnaast heb ik de navaar verbeterd en responsive gemaakt. EN heb ik de Routes verbeterd.
 
-Wat ga je vandaag doen?
+Ik ga verder met waar ik gebleven ben.
 
-Verwacht obstakels/problemen zie je? Kan het team je helpen?
+Hulp nodig van Enes met pushen.
 
 ## Enes Can
 Wat heb je sinds de vorige stand-up gedaan?
